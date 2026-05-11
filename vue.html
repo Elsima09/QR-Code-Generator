@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vue QR Demo</title>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+
+<body>
+
+<div id="app">
+    <h2>{{ title }}</h2>
+    <p>{{ description }}</p>
+</div>
+
+<script>
+const { createApp } = Vue;
+
+createApp({
+    data() {
+        return {
+            title: "Vue QR Generator Page",
+            description: "Halaman ini dibuat agar Vue juga digunakan dalam project."
+        };
+    }
+}).mount("#app");
+</script>
+
+</body>
+</html>
